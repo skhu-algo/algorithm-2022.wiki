@@ -23,7 +23,7 @@ $ git log
 ```
 ### 2. 되돌리고 싶은 커밋을 가리키게 한다
 hard옵션은 되돌리고 싶은 커밋 이후의 커밋내용을 완전히 삭제
-``
+```
 $ git reset --hard 커밋id(6글자)
 or
 $ git reset --soft 커밋id(6글자)
